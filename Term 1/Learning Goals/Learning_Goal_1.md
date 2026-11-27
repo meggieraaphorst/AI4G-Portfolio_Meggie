@@ -1,24 +1,23 @@
 # Learning Goal 1
 
 **Title:**
-_A short, concrete name for this goal._
+_Learning to Analyse User Research Data._
 
 ---
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+_I want to learn how to analyse survey results, recognise patterns and turn research data into useful conclusions. I want to use these conclusions to help our group make decisions about our project and identify relevant datasets.
+
 
 **I will be finished when:**
-_Write the finish line here, in one sentence._
+_I have analysed the survey results, visualised the data and identified at least three useful insights for our project._
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
+_As a CMD student, I have experience with user research, but I want to improve my skills in analysing research results. I want to learn how to make decisions based on actual user needs instead of assumptions. This is useful for our Big Project and my future career._
 
 ---
 
@@ -26,38 +25,50 @@ to you, your interests, your Big Project, or where you want to go after this min
 
 _What steps, activities or methods will you use? Break it into concrete actions, not intentions._
 
-1.
-2.
-3.
-4.
+1. Conduct desk research and develop relevant survey questions.
+2. Collect and organise survey responses.
+3. Learn how to analyse the responses and visualise the results.
+4. Identify at least three useful insights and explain how they can contribute to our project.
 
 ---
 
 ## 4. Who or what do you need?
 
 **People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+_
+- Milou and Slymen: collaboration on the survey.
+- Our target group: survey responses.
+- Organisations that work with deaf people: help reaching our target group.
+- My supervisor: guidance and feedback._
 
 **Tools & software:**
+- Online survey tool.
+- Excel or Google Sheets.
+- GitHub.
 
 **Data & resources:**
+- Desk research.
+- Survey responses.
+- Online resources about research data analysis.
 
 **Possible obstacles, and what I will do about them:**
-
+We might not receive enough survey responses. If this happens, I will contact more organisations and explore other ways to reach our target group. I will also consider the limitations of the collected data when drawing conclusions.
 ---
 
 ## 5. Timeline
 
 **Start date:**
+Start date: Week 12 – 23 November 2026
 
 **Target completion date:**
+End of Week 16
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 | Desk research and survey questions | Week 12 |
+| 2 |  Collect and organise survey responses| Week 13 |
+| 3 | Analyse and visualise the results | Week 13 |
+| 4 | Formulate insights and document findings | Week 14 |
 
 ### Gantt chart
 
@@ -70,17 +81,15 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Research
+    Desk research and survey questions    :a1, 2026-11-23, 5d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Data collection and analysis
+    Collect and organise survey responses :b1, 2026-11-30, 5d
+    Analyse and visualise the results     :b2, 2026-12-02, 3d
 
     section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    Formulate insights and document findings :c1, 2026-12-07, 5d
 ```
 
 ---
@@ -91,4 +100,4 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| 27-11-2026 | Conducted desk research, created a survey with Milou and Slymen and contacted relevant organisations. | Preparing to collect and analyse survey responses. |
