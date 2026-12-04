@@ -1,4 +1,10 @@
+# Individual Learning Goals – Term 2
 
+## Portfolio Documentation
+
+I will develop my individual learning portfolio in Microsoft Word. This document will contain my research, practical assignments, evidence, measurements, weekly progress and personal reflections. GitHub will be used to present my learning goals and provide an overview of my progress.
+
+---
 # Learning Goal 3 – Conducting a Gap Analysis
 
 ## What do I want to achieve?
