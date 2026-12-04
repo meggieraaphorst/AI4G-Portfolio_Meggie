@@ -36,8 +36,7 @@
 
 
 **Possible obstacles, and what I will do about them:**
-We might not receive enough survey responses. If this happens, I will contact more organisations and explore other ways to reach our target group. I will also consider the limitations of the collected data when drawing conclusions.
----
+
 
 ## 5. Timeline
 
