@@ -1,4 +1,3 @@
-<img width="470" height="141" alt="image" src="https://github.com/user-attachments/assets/d233558a-1b66-4580-aeee-19eb67f6498a" /># Term 2 - Week 14
 
 # Term 2 - Week 14
 
